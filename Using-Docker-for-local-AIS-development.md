@@ -18,7 +18,7 @@ $ docker run --name ais --volume "$PWD":/usr/src/app --workdir /usr/src/app --pu
 If this is the first time you're running the command, you'll have to wait a couple of minutes while the Django image gets pulled from Docker Hub and the container gets set up.   
 
 ## What's happening
-This will start a container named `ais" and mount the current working directory as a volume inside the container. We're publishing port 8080 to the host and setting `DJANGO_SETTINGS_MODULE` to `local_settings` so that we don't have to provide `--settings=local_settings` for each command we run on the container. We'll also install the python packages from the `requirements.txt` file and start a local Django server.
+This will start a container named `ais` and mount the current working directory as a volume inside the container. We're publishing port 8080 to the host and setting `DJANGO_SETTINGS_MODULE` to `local_settings` so that we don't have to provide `--settings=local_settings` for each command we run on the container. We'll also install the python packages from the `requirements.txt` file and start a local Django server.
 
 ## What's next
 To issue commands against the container we use `docker exec`. The first time we start a AIS we'll be prompted to log in with our KTH id. Since we are developing locally the CAS login won't work correctly. So to create a new Django user we can use the following command:
