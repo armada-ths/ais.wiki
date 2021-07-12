@@ -1,5 +1,22 @@
 # Code Documentation
+## Prerequisite
+1. `pip install authlib`, authlib package must be installed.
+2. `secrets.py` must contain **ApplicationID** and **ClientSecret** (Ask the responsible for those information) 
+3. Go to settings to implement the 
+```python
+# settings.py
+...
+INSTALLED_APPS += ('kth_login', ...)
+...
+AUTHLIB_OAUTH_CLIENTS = {
+    'kth': {
+        'client_id': ApplicationID,
+        'client_secret': ClientSecret,
+        'api_base_url': 'https://login.ug.kth.se/adfs/oauth2/',
+    }
+}
 
+```
 ## Login
 The login workflow will be describe in this section. 
 1. To see if someone is logged in or not
@@ -10,7 +27,7 @@ def any_view(request):
     else:
         # A user is not logged in yet. Continue to step 2.
 ```
-2. To login in a user.
+2. To login in a user, verify the information given a user from the model `django.contrib.auth.model (User)` must be return otherwise it is returned None.
 ```python 
 from django.urls import reverse
 from django.contrib.auth import login
@@ -25,15 +42,8 @@ def any_view(request):
     login(request, user)
     ...
 ```
-3. To authenticate a user/ verify the information given a user from the model `django.contrib.auth.model (User)` must be return otherwise it is returned None. 
-```python 
-from django.contrib.auth import authenticate
-...
-def any_view(request):
-    ...
-    user = authenticate(username='some_username', password='some_password')
-```
-4. This is the step where we will need information given to us by KTH using `OpenID`.
+3. To authenticate a user with Authlib
+This is the step where we will need information given to us by KTH using `OpenID`.
 ```python
 # Using Authlib
 from django.shortcuts import redirect
@@ -63,7 +73,8 @@ def authorize(request):
     user = oauth.kth.parse_id_token(request, token)
     request.session['user'] = user
     ...
-    # Steps above (2 & 3)
+    # AIS repo have a specific way of saving a user and uses the files from `lib/KTH_Catalog.py`
+    # Steps above (2)
     ...
     return redirect('/')
 ```
