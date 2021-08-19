@@ -10,8 +10,8 @@ INSTALLED_APPS += ('kth_login', ...)
 ...
 AUTHLIB_OAUTH_CLIENTS = {
     'kth': {
-        'client_id': ApplicationID,
-        'client_secret': ClientSecret,
+        'client_id': APPLICATION_ID,
+        'client_secret': CLIENT_SECRET,
         'api_base_url': 'https://login.ug.kth.se/adfs/oauth2/',
     }
 }
