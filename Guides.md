@@ -64,3 +64,21 @@ TODO
 TODO
 
 
+# Django Testing
+TODO
+
+# Real AIS database in local AIS
+TODO
+
+# Generate ER-diagram of database
+TODO
+
+# Server commands
+TODO
+
+# SSH to server on Windows 10
+TODO
+
+# Create developer AIS database
+TODO
+
