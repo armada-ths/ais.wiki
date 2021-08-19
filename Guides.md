@@ -10,6 +10,18 @@ All code for the AIS and other applications that we have in THS Armada can be fo
 3. Go to _Control panel_ **>** _Program and functions_ **>** _Activate/Deactivate Windows functions_:<br />
    • disable **Hyper-V**<br />
    • enable **Windows Hypervisor Platform**
+4. Clone the AIS repo via SSH and cd into it (new to SSH? See how to [generate a new SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and how to [add it to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account))
+   ```
+   git clone git@github.com:armada-ths/ais.git
+   cd ais
+   ```
+5. Navigate to the directory which contains the `provision.sh` file: `cd scripts/vagrant`.
+6. Replace the content of `provision.sh` with the content of [this file](https://drive.google.com/file/d/13EQ9JBYtqI_KeADkCNGw4DGb-rJR8CEq/view?usp=sharing).
+7. Go back to the root directory: `cd ../..` and then run `vagrant up`. This will create your virtual machine containing the AIS system. You can view your virtual machine in the Virtualbox GUI. Take a look at the Vagrantfile in the root and `scripts/vagrant/provision.sh` to see what goes on.
+You might have to run `vagrant up` as admin (and enable it to create new directories on your computer).
+Running `vagrant up` should create two directories under your user: `.vagrant.d` and `.VirtualBox`.
+8. Enter your VirtualBox with `vagrant ssh`.
+9. Now you are inside the virtual environment and you can start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
 
 ### Ubuntu
 1. Download and install:<br />
@@ -25,6 +37,19 @@ All code for the AIS and other applications that we have in THS Armada can be fo
    wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
    sudo apt-get update && sudo apt-get install virtualbox-6.1
    ```
+2. Clone the AIS repo via SSH and cd into it (new to SSH? See how to [generate a new SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and how to [add it to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account))
+   ```
+   git clone git@github.com:armada-ths/ais.git
+   cd ais
+   ```
+3. Run `vagrant up`. This will create your virtual machine containing the AIS system. You can view your virtual machine in the Virtualbox GUI. Take a look at the Vagrantfile in the root and `scripts/vagrant/provision.sh` to see what goes on.
+You might have to run `vagrant up` as admin (and enable it to create new directories on your computer).
+Running `vagrant up` should create two directories under your user: `.vagrant.d` and `.VirtualBox`.
+4. Enter your VirtualBox with `vagrant ssh`.
+5. Now you are inside the virtual environment and you can start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
+
+
+
 
 ### Mac
 
