@@ -21,7 +21,10 @@ All code for the AIS and other applications that we have in THS Armada can be fo
 You might have to run `vagrant up` as admin (and enable it to create new directories on your computer).
 Running `vagrant up` should create two directories under your user: `.vagrant.d` and `.VirtualBox`.
 8. Enter your VirtualBox with `vagrant ssh`.
-9. Now you are inside the virtual environment and you can start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
+9. Now you are inside the virtual environment. Run `sed -i 's/\r//' *.sh`. This will stop windows from converting line endings to CRLF. Also, run `git config --global core.autocrlf true`. Default setting is that file endings will be converted to Windows CRLF and then it will appear as you have done A LOT of changes to your working directory compared to the master branch.
+
+To make sure that git will always convert your CRLF line endings to LF when committing (and the other way around when in the opposite direction) it is recommended to have this setting if you are on a Windows computer. You can read [here](https://help.github.com/en/articles/dealing-with-line-endings) and [here](https://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
+9. Start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
 
 ### Ubuntu
 1. Download and install:<br />
@@ -48,9 +51,16 @@ Running `vagrant up` should create two directories under your user: `.vagrant.d`
 4. Enter your VirtualBox with `vagrant ssh`.
 5. Now you are inside the virtual environment and you can start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
 
-
-
-
 ### Mac
+TODO
+
+## Useful commands
+TODO
+
+## Import the AIS database
+TODO
+
+## Developing procedures
+TODO
 
 
