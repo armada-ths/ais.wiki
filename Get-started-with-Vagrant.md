@@ -61,3 +61,17 @@ You might have to run `vagrant up` as admin (and enable it to create new directo
 Running `vagrant up` should create two directories under your user: `.vagrant.d` and `.VirtualBox`.
 4. Enter your VirtualBox with `vagrant ssh`.
 5. Start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
+
+## Import the developer database
+When setting up your local machine a database user and database will be created with the name `ais_dev`. We want to replace this one with a bigger database that is a copy of the real one to make sure our developing environment is as real as possible. Download and store the `ais-developer-database.sql` file in your AIS directory root (ask the current Head of Internal Systems from where you can download this file).
+
+This database is different from the "real" one in the following ways:
+* It has the accounts listed in this document to be used for testing.
+* It does not have all applications for each recruitment period.
+* It has some default phone numbers and email addresses for the banquet- and university relations participants.
+
+After `vagrant up` and `vagrant ssh`:
+Log into psql as postgres user:  `psql -U postgres`
+Drop the old database: `drop database ais_dev;`
+Quit psql: `\q`
+Now create the database as user postgres: `psql -U postgres < ais-developer-database.sql`
