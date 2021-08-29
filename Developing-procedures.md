@@ -12,8 +12,7 @@ To make sure that git will always convert your CRLF line endings to LF when comm
 More info can be found [here](https://help.github.com/en/articles/dealing-with-line-endings) and [here](https://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/)
 
 #### For everyone
-The following things are done from within the virtual machine (after vagrant up & vagrant ssh).
-
+The following things are done from within the virtual machine, that is, after `vagrant up` and `vagrant ssh`.
 ##### Set the correct user name and email.
 `git config user.name "your name"`
 `git config user.email "your email address"`
