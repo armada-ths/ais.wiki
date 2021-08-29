@@ -25,7 +25,7 @@ The following things are done from within the virtual machine, that is, after `v
 This is also done from inside the virtual machine, that is, after `vagrant up` and `vagrant ssh`.
 
 #### If you've made any database schema changes, including changing rules for attributes
-* `python manage.py makemigrations`: creates a migrations file. This should be included in the git commit!
+* `python manage.py makemigrations`: creates a migrations file. This should be included in the git commit.
 * `python manage.py migrate`: applies the changes to your local AIS.
 
 #### For all changes, including database schema changes
