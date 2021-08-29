@@ -37,7 +37,7 @@
 5. Add the key to the server (this step needs to be performed by a computer already having access to the server).
    1. Sign in to the server via ssh: `ssh armada@bornholm.sys.armada.nu`.
    2. `sudo -i`: goes into admin mode.<br/>
-   **It increadably important that you use ">>" and **not** ">" below since using ">" would override the files.**
+   **It increadably important that you use ">>" and **not** ">" below since using ">" would override the files.** If you want to be on the safe side you can manually append the copied key into the files below using vim.
    3. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/ais/.ssh/authorized_keys` 
    4. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/armada/.ssh/authorized_keys`
    5. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/maps/.ssh/authorized_keys`
