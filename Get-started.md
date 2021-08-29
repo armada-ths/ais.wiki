@@ -50,4 +50,14 @@ Running `vagrant up` should create two directories under your user: `.vagrant.d`
 5. Now you are inside the virtual environment and you can start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
 
 ### Mac
-TODO
+1. Download and install [Vagrant](https://www.vagrantup.com/downloads) and [VirtualBox](https://www.virtualbox.org/). <br />
+2. Clone the AIS repo via SSH and cd into it (new to SSH? See how to [generate a new SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and how to [add it to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account))
+   ```
+   git clone git@github.com:armada-ths/ais.git
+   cd ais
+   ```
+3. Run `vagrant up`. This will create your virtual machine containing the AIS system. You can view your virtual machine in the Virtualbox GUI. Take a look at the Vagrantfile in the root and `scripts/vagrant/provision.sh` to see what goes on.
+You might have to run `vagrant up` as admin (and enable it to create new directories on your computer).
+Running `vagrant up` should create two directories under your user: `.vagrant.d` and `.VirtualBox`.
+4. Enter your VirtualBox with `vagrant ssh`.
+5. Start the server with `./dev-runserver.sh`. Browse to [localhost:8080](http://localhost:8080/) to see your local version of the AIS!
