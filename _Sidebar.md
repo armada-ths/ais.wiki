@@ -1,5 +1,5 @@
 * Guides
-  * [Get started with Vagrant](https://github.com/armada-ths/ais/wiki/Get-started)
+  * [Get started with Vagrant](https://github.com/armada-ths/ais/wiki/Get-started-with-Vagrant)
   * [Get started with Docker](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker)
   * [Useful-commands](https://github.com/armada-ths/ais/wiki/Useful-commands)
   * [Developing procedures](https://github.com/armada-ths/ais/wiki/Developing-procedures)
