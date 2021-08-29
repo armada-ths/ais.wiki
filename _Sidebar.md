@@ -1,6 +1,6 @@
 * Guides
-  * [Get started](https://github.com/armada-ths/ais/wiki/Get-started)
-  * [Setup-development-environment-with-Docker](https://github.com/armada-ths/ais/wiki/Setup-development-environment-with-Docker)
+  * [Get started with Vagrant](https://github.com/armada-ths/ais/wiki/Get-started)
+  * [Get started with Docker](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker)
   * [Useful-commands](https://github.com/armada-ths/ais/wiki/Useful-commands)
   * [Developing procedures](https://github.com/armada-ths/ais/wiki/Developing-procedures)
   * [Django Testing](https://github.com/armada-ths/ais/wiki/Django-Testing)
