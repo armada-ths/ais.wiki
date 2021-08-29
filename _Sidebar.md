@@ -4,7 +4,7 @@
   * [Useful-commands](https://github.com/armada-ths/ais/wiki/Useful-commands)
   * [Developing procedures](https://github.com/armada-ths/ais/wiki/Developing-procedures)
   * [Django Testing](https://github.com/armada-ths/ais/wiki/Django-Testing)
-  * [AIS database](https://github.com/armada-ths/ais/wiki/Create-developer-AIS-database)
+  * [AIS database](https://github.com/armada-ths/ais/wiki/AIS-database)
   * [Generate ER-diagram of database](https://github.com/armada-ths/ais/wiki/Generate-ER-diagram-of-database)
   * [Server commands](https://github.com/armada-ths/ais/wiki/Server-commands)
   * [SSH to server](https://github.com/armada-ths/ais/wiki/SSH-to-server)
