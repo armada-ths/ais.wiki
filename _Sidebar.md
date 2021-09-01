@@ -7,7 +7,7 @@
   * [AIS database](https://github.com/armada-ths/ais/wiki/AIS-database)
 
 * For Head of Internal Systems
-  * [Push codebase to production](https://github.com/armada-ths/ais/wiki/Push-codebase-to-production)
+  * [Push codebase changes to production](https://github.com/armada-ths/ais/wiki/Push-codebase-changes-to-production)
   * [SSH to server](https://github.com/armada-ths/ais/wiki/SSH-to-server)
   * [Generate ER-diagram of database](https://github.com/armada-ths/ais/wiki/Generate-ER-diagram-of-database)
   * [Server commands](https://github.com/armada-ths/ais/wiki/Server-commands)
