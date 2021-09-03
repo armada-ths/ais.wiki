@@ -8,7 +8,7 @@
 
 * API
   * [For AIS](https://github.com/armada-ths/ais/wiki/For-AIS)
-  * [For Armada.nu](#)
+  * [For Armada.nu](https://github.com/armada-ths/ais/wiki/For-Armda.nu)
 
 * For Head of Internal Systems
   * [Push codebase changes to production](https://github.com/armada-ths/ais/wiki/Push-codebase-changes-to-production)
