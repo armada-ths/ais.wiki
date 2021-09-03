@@ -7,7 +7,7 @@
   * [AIS database](https://github.com/armada-ths/ais/wiki/AIS-database)
 
 * API
-  * [For AIS](#)
+  * [For AIS](https://github.com/armada-ths/ais/wiki/For-AIS)
   * [For Armada.nu](#)
 
 * For Head of Internal Systems
