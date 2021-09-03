@@ -6,6 +6,10 @@
   * [Django Testing](https://github.com/armada-ths/ais/wiki/Django-Testing)
   * [AIS database](https://github.com/armada-ths/ais/wiki/AIS-database)
 
+* API
+  * [For AIS](#)
+  * [For Armada.nu](#)
+
 * For Head of Internal Systems
   * [Push codebase changes to production](https://github.com/armada-ths/ais/wiki/Push-codebase-changes-to-production)
   * [SSH to server](https://github.com/armada-ths/ais/wiki/SSH-to-server)
