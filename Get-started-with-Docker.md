@@ -1,4 +1,10 @@
-### Windows
+# Getting started with Docker
+## Table of content
+* [Windows](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#Windows)
+* [Mac](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#Mac)
+* [Linux](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#Linux)
+
+## Windows
 1. Download and install [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
 2. Open Powershell and clone the repository.
 ```bash
@@ -62,7 +68,7 @@ services:
 ...
 ```
 
-### Mac
+## Mac
 1. Download and install [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac).
 2. Open Terminal and clone the repository.
 ```bash
@@ -126,4 +132,4 @@ services:
 ...
 ```
 
-### Linux
+## Linux
