@@ -205,3 +205,6 @@ A: Run this command in the repository directory.
 # Make sure you have the ais-developer-database.sql saved under the directory scripts/vagrant/
 $ docker exec -i ais_db_1 psql -U ais_dev < scripts/vagrant/ais-developer-database.sql
 ```
+And reload the docker-compose with the command
+1. `docker-compose stop` in another terminal.
+2. `docker-compose up` to restart the docker environnement.
