@@ -3,6 +3,7 @@
 * [Windows](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#Windows)
 * [Mac](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#Mac)
 * [Linux](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#Linux)
+* [FAQ](https://github.com/armada-ths/ais/wiki/Get-started-with-Docker#FAQ)
 
 ## Windows
 1. Download and install [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
@@ -195,4 +196,12 @@ services:
     }
 }
 ...
+```
+
+## FAQ
+### Q: Are you getting missing table in the database?
+A: Run this command in the repository directory. 
+```bash
+# Make sure you have the ais-developer-database.sql saved under the directory scripts/vagrant/
+$ docker exec -i ais_db_1 psql -U ais_dev < scripts/vagrant/ais-developer-database.sql
 ```
