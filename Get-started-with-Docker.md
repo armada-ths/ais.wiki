@@ -196,8 +196,8 @@ services:
 ```
 
 ## FAQ
-### Q: Are you getting missing table in the database?
-#### Answer
+### Q: I'm getting "missing table" in the database?
+**Answer**<br />
 Run this command in the repository directory. 
 ```bash
 # Make sure you have the ais-developer-database.sql saved under the directory scripts/vagrant/
