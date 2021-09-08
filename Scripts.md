@@ -1,3 +1,7 @@
+### Get companies signed up for IR 
+
+### Get companies signed up for CR 
+
 ### Get companies that haven't signed up but visited our website
 ```python
 import datetime
