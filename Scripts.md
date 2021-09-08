@@ -36,7 +36,6 @@ signup_logs = SignupLog.objects.filter()
 
 import datetime
 from fair.models import Fair
-from register.models import SignupContract
 from companies.models import SignupLog
 from exhibitors.models import Exhibitor
 
@@ -46,26 +45,22 @@ exhibitors = Exhibitor.objects.filter(fair = fair)
 exhibitor_set = set()
 
 for exhibitor in exhibitors:
-    exhibitor_set.add(str(exhibitor.company))
+  exhibitor_set.add(str(exhibitor.company))
 
 signup_logs = SignupLog.objects.filter()
-signup_contracts = SignupContract.objects.filter()
-
-for signup_contract in signup_contracts:
-    print(signup_contract)
 
 for signup_log in signup_logs:
-    start_date = datetime.datetime(2021, 6, 22, 23, 59)
-    end_date = datetime.datetime(2021, 9, 8, 18, 50)
-    timestamp = signup_log.timestamp
+  start_date = datetime.datetime(2021, 6, 22, 23, 59)
+  end_date = datetime.datetime(2021, 9, 8, 18, 50)
+  timestamp = signup_log.timestamp
 
-    company = signup_log.company
-    have_not_signed = company not in exhibitor_set
+  company = signup_log.company
+  have_not_signed = company not in exhibitor_set
 
-    if start_date < timestamp and timestamp < end_date and have_not_signed:
-      print()
-      print(f"--- {company} ---")
-      print(signup_log.company_contact)
-      print(timestamp)
-      print("---")
+  if start_date < timestamp and timestamp < end_date and have_not_signed:
+    print()
+    print(f"--- {company} ---")
+    print(signup_log.company_contact)
+    print(timestamp)
+    print("---")
 ```
