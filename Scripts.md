@@ -1,5 +1,5 @@
 ### Get companies that haven't signed up but visited our website
-```
+```python
 import datetime
 
 from companies.models import SignupLog
