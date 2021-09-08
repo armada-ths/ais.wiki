@@ -196,7 +196,7 @@ services:
 ```
 
 ## FAQ
-### Q: I'm getting "missing table" in the database?
+### Q: I'm getting "missing table" in the database, what should I do?
 **Answer**<br />
 Run this command in the repository directory. 
 ```bash
