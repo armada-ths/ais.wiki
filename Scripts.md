@@ -50,8 +50,8 @@ for signup_contract in signup_contracts:
   print(signup_contract)
 
 for signup_log in signup_logs:
-  start_date = datetime.datetime(2021, 6, 4, 0, 0)
-  end_date = datetime.datetime(2021, 6, 22, 23, 59)
+  start_date = datetime.datetime(2021, 6, 22, 23, 59)
+  end_date = datetime.datetime(2021, 9, 8, 18, 50)
   timestamp = signup_log.timestamp
 
   company = signup_log.company
