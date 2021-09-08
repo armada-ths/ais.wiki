@@ -5,6 +5,11 @@
 4. Go into Python shell: `python manage.py shell`
 5. Copy-paste your desired script and press enter.
 
+#### If you get `SyntaxError: multiple statements found while compiling a single statement`
+```bash
+echo "set enable-bracketed-paste off" >> ~/.inputrc
+```
+
 ## Scripts
 #### Get companies signed up for IR 
 
