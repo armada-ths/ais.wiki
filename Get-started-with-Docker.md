@@ -13,9 +13,8 @@ $ git clone git@github.com:armada-ths/ais.git
 $ cd ais
 ```
 3. Make sure you have two files in the repository,  `Dockerfile` and `docker-compose.yml`.
-```
+```dockerfile
 # Dockerfile
-
 
 FROM python:3
 
@@ -33,7 +32,7 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
-```
+```dockerfile
 # docker-compose.yml
 
 version: "3.3"
@@ -77,9 +76,8 @@ $ git clone git@github.com:armada-ths/ais.git
 $ cd ais
 ```
 3. Make sure you have two files in the repository,  `Dockerfile` and `docker-compose.yml`.
-```
+```dockerfile
 # Dockerfile
-
 
 FROM python:3
 
@@ -97,7 +95,7 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
-```
+```dockerfile
 # docker-compose.yml
 
 version: "3.3"
@@ -142,9 +140,8 @@ $ git clone git@github.com:armada-ths/ais.git
 $ cd ais
 ```
 4. Make sure you have two files in the repository,  `Dockerfile` and `docker-compose.yml`.
-```
+```dockerfile
 # Dockerfile
-
 
 FROM python:3
 
@@ -162,7 +159,7 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
-```
+```dockerfile
 # docker-compose.yml
 
 version: "3.3"
