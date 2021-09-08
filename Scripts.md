@@ -1,5 +1,9 @@
 ## How to run scripts
-TODO
+1. SSH into the server: `ssh ais@bornholm.sys.armada.nu`
+2. Activate the virtual environment: `. ais_venv/bin/activate`
+3. Go into ais directory: `cd ais`
+4. Go into Python shell: `python manage.py shell`
+5. Copy and paste your desired script and press enter.
 
 ## Scripts
 #### Get companies signed up for IR 
