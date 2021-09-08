@@ -8,7 +8,18 @@
 ## Scripts
 #### Get companies signed up for IR 
 
-#### Get companies signed up for CR 
+#### Get exhibitors
+```python
+from fair.models import Fair
+from exhibitors.models import Exhibitor
+
+fair = Fair.objects.filter(current=True)
+
+exhibitors = Exhibitor.objects.filter(fair = fair)
+
+for exhibitor in exhibitors:
+    print(str(exhibitor.company))
+```
 
 #### Get companies that haven't signed up but visited our website
 ```python
@@ -18,15 +29,37 @@ from companies.models import SignupLog
 
 signup_logs = SignupLog.objects.filter()
 
+import datetime
+from fair.models import Fair
+from register.models import SignupContract
+from companies.models import SignupLog
+from exhibitors.models import Exhibitor
+
+fair = Fair.objects.filter(current=True)
+
+exhibitors = Exhibitor.objects.filter(fair = fair)
+exhibitor_set = set()
+
+for exhibitor in exhibitors:
+    exhibitor_set.add(str(exhibitor.company))
+
+signup_logs = SignupLog.objects.filter()
+signup_contracts = SignupContract.objects.filter()
+
+for signup_contract in signup_contracts:
+  print(signup_contract)
+
 for signup_log in signup_logs:
   start_date = datetime.datetime(2021, 6, 4, 0, 0)
   end_date = datetime.datetime(2021, 6, 22, 23, 59)
   timestamp = signup_log.timestamp
 
+  company = signup_log.company
+  have_not_signed = company not in exhibitor_set
 
-  if start_date < timestamp and timestamp < end_date:
+  if start_date < timestamp and timestamp < end_date and have_not_signed:
     print()
-    print(f"--- {signup_log.company} ---")
+    print(f"--- {company} ---")
     print(signup_log.company_contact)
     print(timestamp)
     print("---")
