@@ -27,19 +27,19 @@ To make sure that git will always convert your CRLF line endings to LF when comm
 ### Ubuntu
 1. Download and install:<br />
    • Vagrant
-   ```
+   ```bash
    curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo apt-key add -
    sudo apt-add-repository "deb [arch=amd64] https://apt.releases.hashicorp.com $(lsb_release -cs) main"
    sudo apt-get update && sudo apt-get install vagrant
    ```
    • VirtualBox
-   ```
+   ```bash
    wget -q https://www.virtualbox.org/download/oracle_vbox_2016.asc -O- | sudo apt-key add -
    wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
    sudo apt-get update && sudo apt-get install virtualbox-6.1
    ```
 2. Clone the AIS repo via SSH and cd into it (new to SSH? See how to [generate a new SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and how to [add it to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account))
-   ```
+   ```bash
    git clone git@github.com:armada-ths/ais.git
    cd ais
    ```
@@ -52,7 +52,7 @@ Running `vagrant up` should create two directories under your user: `.vagrant.d`
 ### Mac
 1. Download and install [Vagrant](https://www.vagrantup.com/downloads) and [VirtualBox](https://www.virtualbox.org/). <br />
 2. Clone the AIS repo via SSH and cd into it (new to SSH? See how to [generate a new SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and how to [add it to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account))
-   ```
+   ```bash
    git clone git@github.com:armada-ths/ais.git
    cd ais
    ```
