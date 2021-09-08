@@ -68,5 +68,5 @@ for signup_log in signup_logs:
         print(signup_log.company_contact)
         print(timestamp)
         print("---")
-
+print("")
 ```
