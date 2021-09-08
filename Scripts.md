@@ -3,7 +3,7 @@
 2. Activate the virtual environment: `. ais_venv/bin/activate`
 3. Go into ais directory: `cd ais`
 4. Go into Python shell: `python manage.py shell`
-5. Copy and paste your desired script and press enter.
+5. Copy-paste your desired script and press enter.
 
 ## Scripts
 #### Get companies signed up for IR 
