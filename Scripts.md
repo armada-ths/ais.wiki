@@ -63,10 +63,9 @@ for signup_log in signup_logs:
     have_not_signed = company not in exhibitor_set
 
     if start_date < timestamp and timestamp < end_date and have_not_signed:
-        print()
-        print(f"--- {company} ---")
-        print(signup_log.company_contact)
-        print(timestamp)
-        print("---")
-print("")
+      print()
+      print(f"--- {company} ---")
+      print(signup_log.company_contact)
+      print(timestamp)
+      print("---")
 ```
