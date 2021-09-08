@@ -16,3 +16,4 @@
   * [Generate ER-diagram of database](https://github.com/armada-ths/ais/wiki/Generate-ER-diagram-of-database)
   * [Server commands](https://github.com/armada-ths/ais/wiki/Server-commands)
   * [What to do if the server is down](https://github.com/armada-ths/ais/wiki/What-to-do-if-the-server-is-down)
+  * [Scripts](https://github.com/armada-ths/ais/wiki/Scripts)
