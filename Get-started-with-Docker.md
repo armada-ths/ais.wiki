@@ -32,7 +32,7 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
-```dockerfile
+```yml
 # docker-compose.yml
 
 version: "3.3"
@@ -95,7 +95,7 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
-```dockerfile
+```yml
 # docker-compose.yml
 
 version: "3.3"
@@ -159,7 +159,7 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
-```dockerfile
+```yml
 # docker-compose.yml
 
 version: "3.3"
