@@ -197,7 +197,8 @@ services:
 
 ## FAQ
 ### Q: Are you getting missing table in the database?
-A: Run this command in the repository directory. 
+#### Answer
+Run this command in the repository directory. 
 ```bash
 # Make sure you have the ais-developer-database.sql saved under the directory scripts/vagrant/
 $ docker exec -i ais_db_1 psql -U ais_dev < scripts/vagrant/ais-developer-database.sql
