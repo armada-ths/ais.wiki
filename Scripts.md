@@ -1,8 +1,12 @@
-### Get companies signed up for IR 
+## How to run scripts
+TODO
 
-### Get companies signed up for CR 
+## Scripts
+#### Get companies signed up for IR 
 
-### Get companies that haven't signed up but visited our website
+#### Get companies signed up for CR 
+
+#### Get companies that haven't signed up but visited our website
 ```python
 import datetime
 
