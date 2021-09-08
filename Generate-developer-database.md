@@ -4,6 +4,9 @@
 
 **Move `ais-developer-database.sql` to the AIS repo and enter its directory, then:**<br />
 
- 
-
-
+1. `vagrant up`
+2. `vagrant ssh`
+3. Log into psql as postgres user: `psql -U postgres`
+4. Drop database: `drop database ais_dev;`
+5. Quit psql: `\q`
+6. Create database as user postgres:  `psql -U postgres < ais-developer-database.sql`
