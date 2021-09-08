@@ -46,7 +46,7 @@ exhibitors = Exhibitor.objects.filter(fair=fair)
 exhibitor_set = set()
 
 for exhibitor in exhibitors:
-	exhibitor_set.add(str(exhibitor.company).upper())
+    exhibitor_set.add(str(exhibitor.company).upper())
 
 signup_logs = SignupLog.objects.filter()
 
