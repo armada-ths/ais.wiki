@@ -5,6 +5,7 @@
   * [Developing procedures](https://github.com/armada-ths/ais/wiki/Developing-procedures)
   * [Django Testing](https://github.com/armada-ths/ais/wiki/Django-Testing)
   * [AIS database](https://github.com/armada-ths/ais/wiki/AIS-database)
+  * [Extensions and more](https://github.com/armada-ths/ais/wiki/Extensions-and-more)
 
 * API
   * [For AIS](https://github.com/armada-ths/ais/wiki/For-AIS)
