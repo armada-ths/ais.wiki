@@ -34,7 +34,6 @@ ADD . /ais/
 
 ```yml
 # docker-compose.yml
-
 version: "3.3"
 
 services:
@@ -44,9 +43,14 @@ services:
       - POSTGRES_DB=ais_dev
       - POSTGRES_USER=ais_dev
       - POSTGRES_PASSWORD=ais_dev
+    volumes: 
+      # - './volume/:/var/lib/postgresql/data' #Uncomment for persistent database storage
+      - './init.sql:/docker-entrypoint-initdb.d/init.sql'
 
   ais:
     build: .
+    environment: 
+      - DJANGO_SETTINGS_MODULE=ais.local.settings
     command: python manage.py runserver 0.0.0.0:8080 --settings local_settings
     volumes:
       - .:/ais
@@ -97,7 +101,6 @@ ADD . /ais/
 
 ```yml
 # docker-compose.yml
-
 version: "3.3"
 
 services:
@@ -107,9 +110,14 @@ services:
       - POSTGRES_DB=ais_dev
       - POSTGRES_USER=ais_dev
       - POSTGRES_PASSWORD=ais_dev
+    volumes: 
+      # - './volume/:/var/lib/postgresql/data' #Uncomment for persistent database storage
+      - './init.sql:/docker-entrypoint-initdb.d/init.sql'
 
   ais:
     build: .
+    environment: 
+      - DJANGO_SETTINGS_MODULE=ais.local.settings
     command: python manage.py runserver 0.0.0.0:8080 --settings local_settings
     volumes:
       - .:/ais
@@ -159,9 +167,9 @@ RUN pip install -r requirements.txt
 ADD . /ais/
 ```
 
+
 ```yml
 # docker-compose.yml
-
 version: "3.3"
 
 services:
@@ -171,9 +179,14 @@ services:
       - POSTGRES_DB=ais_dev
       - POSTGRES_USER=ais_dev
       - POSTGRES_PASSWORD=ais_dev
+    volumes: 
+      # - './volume/:/var/lib/postgresql/data' #Uncomment for persistent database storage
+      - './init.sql:/docker-entrypoint-initdb.d/init.sql'
 
   ais:
     build: .
+    environment: 
+      - DJANGO_SETTINGS_MODULE=ais.local.settings
     command: python manage.py runserver 0.0.0.0:8080 --settings local_settings
     volumes:
       - .:/ais
