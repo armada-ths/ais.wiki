@@ -72,6 +72,6 @@ for answer in all_answers:
 3. `python manage.py shell < remove_sensitive_info3.py`
 
 ### Dump the new database without sensitive info
-1. `./dump-database.sh`
+1. `pg_dumpall -U postgres > ais-developer-database.sql`
 
 Send `ais-developer-database.sql` to your developers!
