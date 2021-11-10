@@ -25,5 +25,5 @@
       * [Get contact info of Armada people](https://github.com/armada-ths/ais/wiki/Get-contact-info-of-Armada-people)
       * []()
       * []()
-      * []()
+  * [Generate and add real database locally](https://github.com/armada-ths/ais/wiki/Generate-and-add-real-database-locally)
   * [Generate developer database](https://github.com/armada-ths/ais/wiki/Generate-developer-database)
