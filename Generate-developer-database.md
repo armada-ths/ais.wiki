@@ -10,7 +10,7 @@
 4. Log into psql as postgres user: `psql -U postgres`
 5. Drop database: `drop database ais_dev;`
 6. Quit psql: `\q`
-7. Create database as user postgres:  `psql -U postgres < ais-database-with-sensitive-info.sql
+7. Create database as user postgres:  `psql -U postgres < ais-database-with-sensitive-info.sql`
 
 ### Create and run script files for removing sensitive data
 ```python
