@@ -21,7 +21,7 @@
       * [Get exhibitors](https://github.com/armada-ths/ais/wiki/Get-exhibitors)
       * [Get companies that haven't signed up but visited our website](https://github.com/armada-ths/ais/wiki/Get-companies-that-haven't-signed-up-but-visited-our-website)
       * [Get dietary restrictions](https://github.com/armada-ths/ais/wiki/Get-dietary-restrictions)
-      * []()
+      * [Get contact info of Armada people](https://github.com/armada-ths/ais/wiki/Get-contact-info-of-Armada-people)
       * []()
       * []()
       * []()
