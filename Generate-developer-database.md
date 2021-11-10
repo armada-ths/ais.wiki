@@ -68,7 +68,8 @@ for answer in all_answers:
 
 **Run the script files**
 1. `python ~/ais/manage.py shell < remove_sensitive_info1.py`
-
+2. `python ~/ais/manage.py shell < remove_sensitive_info2.py`
+3. `python ~/ais/manage.py shell < remove_sensitive_info3.py`
 
 ### Dump the new database without sensitive info
 1. `./dump-database.sh`
