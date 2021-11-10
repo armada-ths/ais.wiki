@@ -12,7 +12,7 @@
 6. Quit psql: `\q`
 7. Create database as user postgres:  `psql -U postgres < ais-database-with-sensitive-info.sql
 
-### Create script files for removing sensitive data
+### Create and run script files for removing sensitive data
 ```python
 # remove_sensitive_info1.py
 from recruitment.models import *
@@ -65,6 +65,10 @@ for answer in all_answers:
     else:
         print('Did not delete: ', answer.user)
 ```
+
+**Run the script files**
+1. `python ~/ais/manage.py shell < remove_sensitive_info1.py`
+
 
 ### Dump the new database without sensitive info
 1. `./dump-database.sh`
