@@ -6,6 +6,7 @@
   * [Django Testing](https://github.com/armada-ths/ais/wiki/Django-Testing)
   * [AIS database](https://github.com/armada-ths/ais/wiki/AIS-database)
   * [Extensions and more](https://github.com/armada-ths/ais/wiki/Extensions-and-more)
+  * [Add developer database locally](https://github.com/armada-ths/ais/wiki/Add-developer-database-locally)
 
 * API
   * [For AIS](https://github.com/armada-ths/ais/wiki/For-AIS)
