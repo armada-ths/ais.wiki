@@ -13,12 +13,12 @@ for participant in participantsObj:
     is_not_armada_person = participant.name is not None
     
     if is_not_armada_person:
-        if participant.name not in have_said_yes:
+        if participant.name not in participants_info:
             participants_info.append(f"{participant.name},{participant.email}")
         else:
             print(participant.name, "is duplicate")
 
-for participant in has_not_answered:
+for participant in participants_info:
     print(participant)
 ```
 
