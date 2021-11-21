@@ -18,6 +18,8 @@ for participant in participantsObj:
         else:
             print(participant.name, "is duplicate")
 
+participants_info.sort()
+
 for participant in participants_info:
     print(participant)
 ```
