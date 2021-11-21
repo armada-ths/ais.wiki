@@ -22,6 +22,7 @@
       * [Get companies that haven't signed up but visited our website](https://github.com/armada-ths/ais/wiki/Get-companies-that-haven't-signed-up-but-visited-our-website)
       * [Get dietary restrictions](https://github.com/armada-ths/ais/wiki/Get-dietary-restrictions)
       * [Get contact info of Armada people](https://github.com/armada-ths/ais/wiki/Get-contact-info-of-Armada-people)
+      * [Get banquet participants](https://github.com/armada-ths/ais/wiki/get-banquet-participants)
       * [Add banquet seatings](https://github.com/armada-ths/ais/wiki/add-banquet-seatings)
       * [Delete banquet seatings](https://github.com/armada-ths/ais/wiki/delete-banquet-seatings)
   * [Generate and add real database locally](https://github.com/armada-ths/ais/wiki/Generate-and-add-real-database-locally)
