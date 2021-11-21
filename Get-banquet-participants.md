@@ -39,7 +39,7 @@ participants_info = []
 # Check who have said yes to the banquet
 for participant in participantsObj:
     is_armada_person = participant.name is None
-    participant.user.first_name + " " + participant.user.last_name
+
     if is_armada_person:
         if participant.name not in participants_info:
             participants_info.append(f"{participant.user.first_name} {participant.user.last_name},{participant.user.email}")
