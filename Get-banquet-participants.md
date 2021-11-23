@@ -14,7 +14,7 @@ for participant in participantsObj:
     is_armada_person = participant.name is None
 
     if is_armada_person:
-        participants_info.append(f"{participant.user.first_name} {participant.user.last_name},{participant.user},(table seat)={participant.seat}")
+        participants_info.append(f"{participant.user.first_name} {participant.user.last_name},{participant.user.email},(table seat)={participant.seat}")
     else:
         participants_info.append(f"{participant.name},{participant.email_address},(table seat)={participant.seat}")
 
