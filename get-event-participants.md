@@ -12,6 +12,7 @@ for event in events:
     current_participants = Participant.objects.filter(event=event)
     num_participants = len(current_participants)
     if num_participants > 0:
-        print(f"{event.name} had {num_participants} participants")
+        if "waiting list" not in event.name.lower():
+            print(f"{event.name} had {num_participants} participants")
 
 ```
