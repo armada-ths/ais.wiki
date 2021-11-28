@@ -25,5 +25,6 @@
       * [Get banquet participants](https://github.com/armada-ths/ais/wiki/get-banquet-participants)
       * [Add banquet seatings](https://github.com/armada-ths/ais/wiki/add-banquet-seatings)
       * [Delete banquet seatings](https://github.com/armada-ths/ais/wiki/delete-banquet-seatings)
+      * [Get event participants](https://github.com/armada-ths/ais/wiki/get-event-participants)
   * [Generate and add real database locally](https://github.com/armada-ths/ais/wiki/Generate-and-add-real-database-locally)
   * [Generate developer database](https://github.com/armada-ths/ais/wiki/Generate-developer-database)
