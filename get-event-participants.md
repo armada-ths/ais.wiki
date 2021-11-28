@@ -10,6 +10,8 @@ print(f"len(events)={len(events)}")
 
 for event in events:
     current_participants = Participant.objects.filter(event=event)
-    print(len(current_participants))
+    num_participants = len(current_participants)
+    if num_participants > 0:
+        print(f"{event.name} had {num_participants} participants")
 
 ```
