@@ -26,12 +26,12 @@ for event, participants in event_and_participants.items():
     for participant_idx in range(156):
         try:
             participant = participants[participant_idx]
-            participant_email = participant.email_address
+            participant_email = f" ({participant.assigned_email()})"
         except:
             participant = ""
             participant_email = ""
 
-        rows[participant_idx + 1] += f"{participant} ({participant_email}),"
+        rows[participant_idx + 1] += f"{participant}{participant_email},"
 
     event_count += 1
 
