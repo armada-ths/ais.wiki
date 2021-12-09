@@ -28,3 +28,4 @@
       * [Get event participants](https://github.com/armada-ths/ais/wiki/get-event-participants)
   * [Generate and add real database locally](https://github.com/armada-ths/ais/wiki/Generate-and-add-real-database-locally)
   * [Generate developer database](https://github.com/armada-ths/ais/wiki/Generate-developer-database)
+  * [Upgrade Armadas wiki](https://github.com/armada-ths/ais/wiki/upgrade-Armadas-wiki)
