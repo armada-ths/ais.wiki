@@ -38,10 +38,10 @@
    1. Sign in to the server via ssh: `ssh armada@bornholm.sys.armada.nu`.
    2. `sudo -i`: goes into admin mode.<br/>
    **It increadably important that you use ">>" and **not** ">" below since using ">" would override the files.** If you want to be on the safe side you can manually append the copied key into the files below using vim.
-   3. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/ais/.ssh/authorized_keys` 
-   4. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/armada/.ssh/authorized_keys`
-   5. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/maps/.ssh/authorized_keys`
-   6. `echo -n "<the-key-copied-in-step-4>" >> /usr/home/wiki/.ssh/authorized_keys`
+   3. `echo -n "<the-key-copied-in-step-4>\n" >> /usr/home/ais/.ssh/authorized_keys` 
+   4. `echo -n "<the-key-copied-in-step-4>\n" >> /usr/home/armada/.ssh/authorized_keys`
+   5. `echo -n "<the-key-copied-in-step-4>\n" >> /usr/home/maps/.ssh/authorized_keys`
+   6. `echo -n "<the-key-copied-in-step-4>\n" >> /usr/home/wiki/.ssh/authorized_keys`
 
 ### For everyone
 `git remote add ais ais@bornholm.sys.armada.nu:/usr/home/ais/git`: add the ais production remote.
