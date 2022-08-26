@@ -1,1 +1,1 @@
-TODO
+`ssh armada@bornholm.sys.armada.nu`
